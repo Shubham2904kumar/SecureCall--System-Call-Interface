@@ -1,0 +1,4 @@
+2026-04-20 02:51:50 | user1 | LOGIN | SUCCESS | user
+2026-04-20 02:52:00 | user1 | LOGOUT | SUCCESS | 
+2026-04-20 02:52:17 | admin | LOGIN | SUCCESS | admin
+2026-04-20 02:55:05 | admin | LOGOUT | SUCCESS | 
